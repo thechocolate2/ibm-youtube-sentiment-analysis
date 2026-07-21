@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Data (raw/scraped data can be large or contain user data — keep out of git)
+data/*.csv
+
+# Trained models (regenerate by re-running the notebook)
+models/*.pkl
+models/*.h5
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

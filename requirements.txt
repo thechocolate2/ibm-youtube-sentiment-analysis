@@ -1,0 +1,11 @@
+pandas
+numpy
+nltk
+scikit-learn
+tensorflow
+matplotlib
+seaborn
+wordcloud
+joblib
+google-api-python-client
+python-dotenv
